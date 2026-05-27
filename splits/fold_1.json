@@ -1,0 +1,12 @@
+{
+    "train_subjects": [
+        "sub001",
+        "sub002"
+    ],
+    "validation_subjects": [
+        "sub003"
+    ],
+    "test_subjects": [
+        "sub004"
+    ]
+}
